@@ -1,0 +1,31 @@
+# Editor and IDE caches
+.cache/
+.vscode/
+*.ipch
+mmap_address.bin
+.browse.vc.db
+
+# Build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+
+# Compiled objects and binaries
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Known local binaries
+c_plus_plus/move_vs_copy_demo
